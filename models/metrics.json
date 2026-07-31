@@ -1,0 +1,150 @@
+{
+  "roc_auc": 0.9052010609238419,
+  "average_precision": 0.8551799625749414,
+  "ks_statistic": 0.6570335046091578,
+  "confusion_matrix": [
+    [
+      7676,
+      509
+    ],
+    [
+      1230,
+      3085
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.8618908600943185,
+      "recall": 0.9378130726939523,
+      "f1-score": 0.8982505412205254,
+      "support": 8185.0
+    },
+    "1": {
+      "precision": 0.8583750695603785,
+      "recall": 0.7149478563151797,
+      "f1-score": 0.7801239094702238,
+      "support": 4315.0
+    },
+    "accuracy": 0.86088,
+    "macro avg": {
+      "precision": 0.8601329648273485,
+      "recall": 0.826380464504566,
+      "f1-score": 0.8391872253453746,
+      "support": 12500.0
+    },
+    "weighted avg": {
+      "precision": 0.8606772092020024,
+      "recall": 0.86088,
+      "f1-score": 0.8574732279403213,
+      "support": 12500.0
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "rent_on_time_ratio",
+      "importance": 503
+    },
+    {
+      "feature": "weekend_spend_ratio",
+      "importance": 354
+    },
+    {
+      "feature": "income_trend",
+      "importance": 344
+    },
+    {
+      "feature": "gig_share",
+      "importance": 277
+    },
+    {
+      "feature": "income_gap_cv",
+      "importance": 250
+    },
+    {
+      "feature": "disc_to_ess_ratio",
+      "importance": 247
+    },
+    {
+      "feature": "income_concentration",
+      "importance": 240
+    },
+    {
+      "feature": "salary_income",
+      "importance": 231
+    },
+    {
+      "feature": "savings_rate",
+      "importance": 221
+    },
+    {
+      "feature": "min_balance",
+      "importance": 211
+    },
+    {
+      "feature": "avg_balance",
+      "importance": 187
+    },
+    {
+      "feature": "income_gap_mean",
+      "importance": 174
+    },
+    {
+      "feature": "balance_volatility",
+      "importance": 173
+    },
+    {
+      "feature": "rent_to_income",
+      "importance": 172
+    },
+    {
+      "feature": "gig_income",
+      "importance": 156
+    },
+    {
+      "feature": "discretionary_spend",
+      "importance": 152
+    },
+    {
+      "feature": "days_negative",
+      "importance": 148
+    },
+    {
+      "feature": "essential_spend",
+      "importance": 147
+    },
+    {
+      "feature": "monthly_expense",
+      "importance": 142
+    },
+    {
+      "feature": "total_days",
+      "importance": 139
+    },
+    {
+      "feature": "txn_per_day",
+      "importance": 138
+    },
+    {
+      "feature": "monthly_income",
+      "importance": 136
+    },
+    {
+      "feature": "n_transactions",
+      "importance": 129
+    },
+    {
+      "feature": "net_cashflow",
+      "importance": 79
+    },
+    {
+      "feature": "unique_merchants",
+      "importance": 16
+    },
+    {
+      "feature": "overdraft_events",
+      "importance": 14
+    }
+  ],
+  "n_train": 37500,
+  "n_test": 12500
+}
